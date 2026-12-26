@@ -1,0 +1,49 @@
+site_name: Startup Basics
+site_description: A plain-language, six-step guide to business thinking for small startups.
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - toc:
+      permalink: true
+validation:
+  links:
+    anchors: warn
+nav:
+  - Home: index.md
+  - Lessons:
+      - 1. Founder mindset: lessons/1-mindset.md
+      - 2. Customer and problem: lessons/2-customer.md
+      - 3. Value and positioning: lessons/3-value.md
+      - 4. Business model and pricing: lessons/4-business-model.md
+      - 5. Getting customers: lessons/5-getting-customers.md
+      - 6. Focus and numbers: lessons/6-focus.md
+  - Worksheets:
+      - Customer interview: worksheets/interview.md
+      - One-page plan: worksheets/one-page-plan.md
+  - Glossary: glossary.md
