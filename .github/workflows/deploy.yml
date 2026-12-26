@@ -1,6 +1,7 @@
 name: Publish site
-# Manual only while the repository is private: a published site can be public.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: write

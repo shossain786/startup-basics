@@ -1,5 +1,8 @@
 site_name: Startup Basics
 site_description: A plain-language, six-step guide to business thinking for small startups.
+site_url: https://shossain786.github.io/startup-basics/
+repo_url: https://github.com/shossain786/startup-basics
+repo_name: shossain786/startup-basics
 theme:
   name: material
   features:

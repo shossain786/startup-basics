@@ -1,12 +1,14 @@
 # Startup Basics
 
 A plain-language, six-step guide to business thinking for small startups.
+
+**Read it here: https://shossain786.github.io/startup-basics/**
+
 The lessons are Markdown files in `docs/`.
 
 ## Edit it
 
-Change any file in `docs/` on GitHub and commit. 
-The site is not published yet. The "Publish site" workflow only runs when started by hand.
+Change any file in `docs/` on GitHub and commit. The site rebuilds by itself.
 
 ## Preview it on your computer
 
