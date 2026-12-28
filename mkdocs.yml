@@ -1,5 +1,5 @@
 site_name: Startup Basics
-site_description: A plain-language, six-step guide to business thinking for small startups.
+site_description: A plain-language, seven-step guide to business thinking for small startups.
 site_url: https://shossain786.github.io/startup-basics/
 repo_url: https://github.com/shossain786/startup-basics
 repo_name: shossain786/startup-basics
@@ -46,6 +46,7 @@ nav:
       - 4. Business model and pricing: lessons/4-business-model.md
       - 5. Getting customers: lessons/5-getting-customers.md
       - 6. Focus and numbers: lessons/6-focus.md
+      - 7. Keeping customers: lessons/7-keeping-customers.md
   - Worksheets:
       - Customer interview: worksheets/interview.md
       - One-page plan: worksheets/one-page-plan.md

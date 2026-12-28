@@ -14,5 +14,6 @@
 | **MVP** | Minimum viable product: the smallest version that tests your idea |
 | **Pivot** | Changing a main part of your plan because of what you learned |
 | **Positioning** | How customers see you compared with their alternatives |
+| **Retention** | The share of customers who stay in a period |
 | **Runway** | How many months your cash will last at the current rate |
 | **Variable costs** | Costs that rise with each sale |

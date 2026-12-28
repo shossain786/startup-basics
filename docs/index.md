@@ -12,6 +12,7 @@ Each lesson takes about 5 minutes to read, followed by one exercise on **your ow
 | [4. Business model and pricing](lessons/4-business-model.md) | How do I make money, and does each sale earn a profit? |
 | [5. Getting customers](lessons/5-getting-customers.md) | Where do I find my first 10 customers, then my first 100? |
 | [6. Focus and numbers](lessons/6-focus.md) | What should I measure, and what should I say no to? |
+| [7. Keeping customers](lessons/7-keeping-customers.md) | Why do customers leave, and how do I help them stay? |
 
 ## Start here
 

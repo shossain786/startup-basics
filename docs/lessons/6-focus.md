@@ -61,3 +61,5 @@ Every 90 days, compare the results with the target you set in advance:
 
 ??? question "Quick check: sign-ups doubled, but hardly anyone comes back. Is that good news?"
     Only partly. Your message attracts people, but the product isn't keeping them. Find out why they leave before you look for more sign-ups.
+
+Next: [Keeping customers](7-keeping-customers.md)
