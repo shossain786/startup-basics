@@ -4,6 +4,7 @@
 |---|---|
 | **Assumption** | Something you believe but haven't proved |
 | **Break-even point** | The number of sales at which income covers costs |
+| **Cash flow** | Money moving in and out of the business, and when it moves |
 | **Channel** | A way of reaching customers, such as referrals or ads |
 | **Churn** | The share of customers who leave in a period |
 | **Contribution** | Money left from a sale after its direct costs |

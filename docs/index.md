@@ -13,6 +13,7 @@ Each lesson takes about 5 minutes to read, followed by one exercise on **your ow
 | [5. Getting customers](lessons/5-getting-customers.md) | Where do I find my first 10 customers, then my first 100? |
 | [6. Focus and numbers](lessons/6-focus.md) | What should I measure, and what should I say no to? |
 | [7. Keeping customers](lessons/7-keeping-customers.md) | Why do customers leave, and how do I help them stay? |
+| [8. Managing cash](lessons/8-managing-cash.md) | Will I have enough money to pay the bills next month? |
 
 ## Start here
 

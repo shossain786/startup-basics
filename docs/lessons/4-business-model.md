@@ -41,7 +41,7 @@ Cost sets your minimum. Value sets the most you could charge. Pick a starting pr
 
 Profit and cash are different. If a customer pays in 60 days but your supplier wants paying today, you can be profitable and still run out of money.
 
-**Runway** = cash in the bank ÷ net cash you spend each month. With $6,000 and $1,000 going out a month, you have 6 months.
+**Runway** = cash in the bank ÷ net cash you spend each month. With $6,000 and $1,000 going out a month, you have 6 months. [Lesson 8](8-managing-cash.md) covers this in more detail.
 
 ## Exercise
 

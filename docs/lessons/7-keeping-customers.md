@@ -62,3 +62,5 @@ Let them go easily. Hiding the cancel button may delay a loss, but it costs you 
 
 ??? question "Quick check: you gain 10 customers a month and lose 9. Should you spend more on marketing?"
     Not yet. You are growing by only 1 a month, and more marketing would bring people into the same leak. Find out why they leave, fix the main reason, then look for more customers.
+
+Next: [Managing cash](8-managing-cash.md)
