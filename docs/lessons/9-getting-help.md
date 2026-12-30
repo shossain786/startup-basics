@@ -86,3 +86,5 @@ Expect the first few weeks to take more of your time, not less. If their way is 
 
 ??? question "Quick check: you're exhausted and behind on everything. Should you hire someone now?"
     Not as the first step. Finding and training someone takes time you don't have, and unclear work stays unclear when someone else does it. Stop or simplify what you can, write down one task, then try a few paid hours of help with it.
+
+Next: [Funding your business](10-funding.md)

@@ -10,6 +10,7 @@
 | **Contribution** | Money left from a sale after its direct costs |
 | **Customer acquisition cost (CAC)** | Average spend to win one new customer |
 | **Delegation** | Handing a task to someone else, with a clear result and limits |
+| **Equity** | A share of the ownership of a business |
 | **Fixed costs** | Costs that stay about the same however much you sell |
 | **Funnel** | The steps from first hearing about you to buying |
 | **Lifetime value (LTV)** | Total contribution you expect from a customer before they leave |

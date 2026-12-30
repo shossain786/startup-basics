@@ -1,6 +1,6 @@
 # Startup Basics
 
-A plain-language, nine-step guide to business thinking for small startups.
+A plain-language, ten-step guide to business thinking for small startups.
 
 **Read it here: https://shossain786.github.io/startup-basics/**
 
