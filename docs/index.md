@@ -14,6 +14,7 @@ Each lesson takes about 5 minutes to read, followed by one exercise on **your ow
 | [6. Focus and numbers](lessons/6-focus.md) | What should I measure, and what should I say no to? |
 | [7. Keeping customers](lessons/7-keeping-customers.md) | Why do customers leave, and how do I help them stay? |
 | [8. Managing cash](lessons/8-managing-cash.md) | Will I have enough money to pay the bills next month? |
+| [9. Getting help](lessons/9-getting-help.md) | What should I hand over, and can I afford to? |
 
 ## Start here
 

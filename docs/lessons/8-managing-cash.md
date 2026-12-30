@@ -73,3 +73,5 @@ Keep your real figures in private notes, not in a public place.
 
 ??? question "Quick check: sales doubled this month, but your bank balance fell. Is something wrong?"
     Not necessarily. Growth often uses cash first, because you pay for stock or work before customers pay you. Check your forecast: if the balance recovers when they pay, you need to plan for the gap. If it never recovers, look again at your profit per sale.
+
+Next: [Getting help](9-getting-help.md)

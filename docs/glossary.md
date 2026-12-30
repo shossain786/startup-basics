@@ -9,6 +9,7 @@
 | **Churn** | The share of customers who leave in a period |
 | **Contribution** | Money left from a sale after its direct costs |
 | **Customer acquisition cost (CAC)** | Average spend to win one new customer |
+| **Delegation** | Handing a task to someone else, with a clear result and limits |
 | **Fixed costs** | Costs that stay about the same however much you sell |
 | **Funnel** | The steps from first hearing about you to buying |
 | **Lifetime value (LTV)** | Total contribution you expect from a customer before they leave |
